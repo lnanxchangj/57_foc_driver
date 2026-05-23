@@ -8,7 +8,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -54,13 +54,6 @@ static uint16_t hMFTaskCounterM1 = 0; //cstat !MISRAC2012-Rule-8.9_a
 static volatile uint16_t hBootCapDelayCounterM1 = ((uint16_t)0);
 static volatile uint16_t hStopPermanencyCounterM1 = ((uint16_t)0);
 static volatile uint8_t bMCBootCompleted = ((uint8_t)0);
-
-#define M1_CHARGE_BOOT_CAP_TICKS          (((uint16_t)SYS_TICK_FREQUENCY * (uint16_t)10) / 1000U)
-#define M1_CHARGE_BOOT_CAP_DUTY_CYCLES ((uint32_t)0.000\
-                                      * ((uint32_t)PWM_PERIOD_CYCLES / 2U))
-#define M2_CHARGE_BOOT_CAP_TICKS         (((uint16_t)SYS_TICK_FREQUENCY * (uint16_t)10) / 1000U)
-#define M2_CHARGE_BOOT_CAP_DUTY_CYCLES ((uint32_t)0\
-                                      * ((uint32_t)PWM_PERIOD_CYCLES2 / 2U))
 
 /* USER CODE BEGIN Private Variables */
 
@@ -474,4 +467,4 @@ LL_GPIO_LockPin(M1_BUS_VOLTAGE_GPIO_Port, M1_BUS_VOLTAGE_Pin);
 
 /* USER CODE END mc_task 0 */
 
-/******************* (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/******************* (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

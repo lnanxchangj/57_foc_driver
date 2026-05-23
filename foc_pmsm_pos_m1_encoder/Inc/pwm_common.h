@@ -8,7 +8,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -37,6 +37,14 @@ extern "C" {
 #define NB_CONVERSIONS 16u
 
 /** @addtogroup MCSDK
+  * @{
+  */
+
+/** @addtogroup ConvFOC
+  * @{
+  */
+
+/** @addtogroup MCLLAPI
   * @{
   */
 
@@ -78,4 +86,4 @@ void waitForPolarizationEnd(TIM_TypeDef *TIMx, uint16_t *SWerror, uint8_t repCnt
 
 #endif /* PWMNCOMMON_H */
 
-/******************* (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/******************* (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

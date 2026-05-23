@@ -2,7 +2,7 @@
   "version": 8,
   "algorithm": "FOC",
   "description": "",
-  "workBenchVersion": "6.4.1",
+  "workBenchVersion": "6.4.2",
   "workBenchVersionFileCreation": "6.4.1",
   "hardwares": {
     "type": "INVERTER",
@@ -816,13 +816,13 @@
       },
       "driveManagement_0": {
         "currentReg": {
-          "controlMode": "position",
+          "controlMode": "speed",
           "autoPI": true,
           "KpKi": {
             "P": "Number.NaN",
             "I": "Number.NaN"
           },
-          "cutOffFrequency": "Number.NaN",
+          "cutOffFrequency": 6000,
           "useMTPA": false,
           "feedForward": false,
           "MTPATarget": "Number.NaN"
@@ -833,11 +833,11 @@
           "commutationTime": "Number.NaN",
           "KpKi": {
             "P": {
-              "num": 30000,
-              "den": 2048
+              "num": 2098,
+              "den": 8192
             },
             "I": {
-              "num": 5800,
+              "num": 0,
               "den": 16384
             }
           },
@@ -887,15 +887,15 @@
           "executionRate": "Number.NaN",
           "KpKiKd": {
             "P": {
-              "num": 1000,
+              "num": 10000,
               "den": 1024
             },
             "D": {
-              "num": 500,
+              "num": 1000,
               "den": 16
             },
             "I": {
-              "num": 500,
+              "num": 1000,
               "den": 32768
             }
           }
@@ -908,6 +908,41 @@
         "modulationFlags": {
           "overModulation": false,
           "discontinuousPWM": false
+        }
+      },
+      "motor_0": {
+        "label": "",
+        "description": "",
+        "polePairs": "Number.NaN",
+        "mmsType": "",
+        "rs": 0.35,
+        "ls": 0.64,
+        "mmsLd_lq_ratio": "Number.NaN",
+        "maxCurrent": 10,
+        "maxDCVoltage": 24,
+        "BEmfConstant": 3,
+        "inertia": 4,
+        "friction": 0.1,
+        "maxRatedSpeed": 6800,
+        "hasHallSensor": false,
+        "hallSensor": {
+          "sensorsDisplacement": "Number.NaN",
+          "placementElectricalAngle": "Number.NaN"
+        },
+        "hasQuadratureEncoder": true,
+        "quadratureEncoder": {
+          "pulsesPerMechanicalRevolution": 2000,
+          "hasIndexPin": false
+        },
+        "nominalCurrent": "Number.NaN",
+        "nominalDCVoltage": "Number.NaN"
+      },
+      "powerSwitches_0": {
+        "setting": {
+          "PWMFrequency": 16000,
+          "chargeBootCapDuty": "Number.NaN",
+          "chargeBootCapMs": "Number.NaN",
+          "drivingTopology": ""
         }
       }
     }

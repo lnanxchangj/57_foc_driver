@@ -7,7 +7,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -16,7 +16,7 @@
   *                             www.st.com/SLA0044
   *
   ******************************************************************************
-  * @ingroup MCIAPI
+  * @ingroup  MCIAPI
   */
 
 #include "mc_interface.h"
@@ -28,14 +28,25 @@
   * @{
   */
 
+/** @addtogroup COMMON_MC
+  * @{
+  */
+
 /**
-  * @defgroup CAI Application Programming Interface
-  * @brief Interface for Motor Control applications using the classic SDK
+  * @defgroup COMMON_MC Common Motor Control
+  * @brief
   *
   * @{
   */
 
-/** @defgroup MCIAPI Motor Control API
+/**
+  * @defgroup CAI Application Programming Interface
+  * @brief Interface for Motor Control applications using the classic SDK for FOC and SixStep.
+  *
+  * @{
+  */
+
+/** @defgroup  MCIAPI Motor Control API
   *
   * @brief High level Programming Interface of the Motor Control SDK
   *
@@ -244,33 +255,6 @@ __weak void MC_ProgramTorqueRampMotor1(int16_t hFinalTorque, uint16_t hDurationm
 __weak void MC_ProgramTorqueRampMotor1_F(float_t FinalTorque, uint16_t hDurationms)
 {
   MCI_ExecTorqueRamp_F(pMCI[M1], FinalTorque, hDurationms);
-}
-
-/**
-  * @brief Programs a position command for Motor 1 for later or immediate execution.
-  *
-  *  A position command allows to program a specific movement from current position to
-  *  the @p fTargetPosition target mechanical angle reference in the given @p fDuration time.
-  *
-  *  Invoking the MC_ProgramPositionCommandMotor1() function programs a target position
-  * with the provided parameters. The programmed position is executed immediately if
-  * there is no movement ongoing.
-  *
-  *  The Application can check the status of the control with the MC_GetControlPositionStatusMotor1()
-  * to know whether the motor is ready to execute a new command or not.
-  *
-  * @note when the duration is set to 0, the input target position is immediately executed.
-  * By calling repeatedly the command with an update of input target angle, the control will be in follow mode.
-  *
-  *
-  * @param  fTargetPosition Target mechanical angle reference at the end of the movement.
-  *         This value represents the final position expressed in radian.
-  * @param  fDuration Duration of the movement expressed in seconds.
-  *         It is possible to set 0 to perform an instantaneous angular change (follow mode).
-  */
-__weak void MC_ProgramPositionCommandMotor1(float_t fTargetPosition, float_t fDuration)
-{
-  MCI_ExecPositionCommand(pMCI[M1], fTargetPosition, fDuration);
 }
 
 /**
@@ -743,67 +727,16 @@ __weak float_t MC_GetAveragePowerMotor1_F(void)
 }
 
 /**
- * @brief returns the current control position state of Motor 1.
- *   */
-__weak PosCtrlStatus_t MC_GetControlPositionStatusMotor1(void)
-{
-  return (MCI_GetCtrlPositionState(pMCI[M1]));
-}
-
-/**
- * @brief returns the alignment state of Motor 1.
- *   */
-__weak AlignStatus_t MC_GetAlignmentStatusMotor1(void)
-{
-  return (MCI_GetAlignmentStatus(pMCI[M1]));
-}
-
-/**
- * @brief returns the current position of Motor 1.
- *   */
-__weak float_t MC_GetCurrentPosition1(void)
-{
-  return (MCI_GetCurrentPosition(pMCI[M1]));
-}
-
-/**
- * @brief returns the target position of Motor 1.
- *   */
-__weak float_t MC_GetTargetPosition1(void)
-{
-  return (MCI_GetTargetPosition(pMCI[M1]));
-}
-
-/**
- * @brief returns the total movement duration to reach the target position of Motor 1.
- *   */
-__weak float_t MC_GetMoveDuration1(void)
-{
-  return (MCI_GetMoveDuration(pMCI[M1]));
-}
-
-/**
- * @brief returns the current estimated angle of the Motor 1.
- *   */
-__weak float_t MC_GetCtrlPositionAngle1(void)
-{
-  return (MCI_GetCtrlPositionAngle(pMCI[M1]));
-}
-
-/**
- * @brief sets the current estimated anglular position of the Motor 1.
- * @param  fCurrentPosition current mechanical angular position (in radian).
- *   */
-__weak void MC_SetCtrlPositionAngle1(float_t fCurrentPosition)
-{
-  MCI_SetCtrlPositionAngle(pMCI[M1], fCurrentPosition);
-}
-
-/**
  * @brief Not implemented MC_Profiler function.
  *  */ //cstat !MISRAC2012-Rule-2.7 !RED-unused-param  !MISRAC2012-Rule-2.7  !MISRAC2012-Rule-8.13
 __weak uint8_t MC_ProfilerCommand(uint16_t rxLength, uint8_t *rxBuffer, int16_t txSyncFreeSpace, uint16_t *txLength, uint8_t *txBuffer)
 {
+  (void)rxLength;
+  (void)rxBuffer;
+  (void)txSyncFreeSpace;
+  (void)txLength;
+  (void)txBuffer;
+
   return (MCP_CMD_UNKNOWN);
 }
 
@@ -819,5 +752,5 @@ __weak uint8_t MC_ProfilerCommand(uint16_t rxLength, uint8_t *rxBuffer, int16_t 
   * @}
   */
 
-/************************ (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/************************ (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/
 

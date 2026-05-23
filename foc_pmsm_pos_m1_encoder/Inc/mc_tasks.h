@@ -7,7 +7,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -34,9 +34,31 @@
   * @{
   */
 
+/** @addtogroup COMMON_MC
+  * @{
+  */
+
+/**
+  * @defgroup COMMON_MC Common Motor Control
+  * @brief
+  *
+  * @{
+  */
+
+/** @addtogroup DynamicLoops
+  * @{
+  */
+
+ /** @defgroup DynamicLoops Dynamic loops
+  *
+  * @brief
+  *
+  * @{
+  */
+
 /** @defgroup MCTasks Motor Control Tasks
   *
-  * @brief Motor Control subsystem configuration and operation routines.
+  * @brief Common Motor Control subsystem configuration and operation routines.
   *
   * @{
   */
@@ -118,4 +140,4 @@ void mc_lock_pins(void);
 #endif /* __cpluplus */
 
 #endif /* MCTASKS_H */
-/******************* (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/******************* (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

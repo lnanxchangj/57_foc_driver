@@ -8,7 +8,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -24,7 +24,7 @@
 #include "register_interface.h"
 #include "parameters_conversion.h"
 
-#define FIRMWARE_NAME_STR "ST MC SDK\tVer.6.4.1"
+#define FIRMWARE_NAME_STR "ST MC SDK\tVer.6.4.2"
 
 const char_t CTL_BOARD[] = "DMF407_M1";
 static const char_t M1_PWR_BOARD[] = "DMF407_M1";
@@ -42,7 +42,7 @@ const GlobalConfig_reg_t globalConfig_reg =
 
 static const ApplicationConfig_reg_t M1_ApplicationConfig_reg =
 {
-  .maxMechanicalSpeed = 4000,
+  .maxMechanicalSpeed = 6800,
   .maxReadableCurrent = M1_MAX_READABLE_CURRENT,
   .nominalCurrent     = 10,
   .nominalVoltage     = 24,
@@ -54,9 +54,9 @@ static const MotorConfig_reg_t M1_MotorConfig_reg =
 {
   .polePairs  = 4,
   .ratedFlux  = 3.0,
-  .rs         = 0.59,
-  .ls         = 0.00066*1.000,
-  .ld         = 0.00066,
+  .rs         = 0.35,
+  .ls         = 0.00064*1.000,
+  .ld         = 0.00064,
   .maxCurrent = 10,
   .name = "42JSF840AS-1000-8"
 };
@@ -78,4 +78,4 @@ const FOCFwConfig_reg_t* FOCConfig_reg[NBR_OF_MOTORS] = {&M1_FOCConfig_reg};
 const MotorConfig_reg_t* MotorConfig_reg[NBR_OF_MOTORS] = {&M1_MotorConfig_reg};
 const ApplicationConfig_reg_t* ApplicationConfig_reg[NBR_OF_MOTORS] = {&M1_ApplicationConfig_reg};
 
-/************************ (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/************************ (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

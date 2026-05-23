@@ -11,7 +11,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -27,6 +27,10 @@
 #include "mc_config.h"
 
 /** @addtogroup MCSDK
+  * @{
+  */
+
+/** @addtogroup COMMON_MC
   * @{
   */
 
@@ -327,5 +331,5 @@ void RCM_WaitForConv(void)
   * @}
   */
 
-/************************ (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/************************ (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/
 

@@ -9,7 +9,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -187,7 +187,6 @@
 #define  MC_REG_FLUXWK_KP_DIV            ((101 << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
 #define  MC_REG_FLUXWK_KI_DIV            ((102 << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
 #define  MC_REG_STARTUP_CURRENT_REF      ((105 << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
-#define  MC_REG_PULSE_VALUE              ((106 << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
 #define  MC_REG_FOC_VQREF                ((107 << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
 #define  MC_REG_OPENLOOP_CURRFACTOR      ((108U << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
 #define  MC_REG_CURR_MONITOR             ((109U << ELT_IDENTIFIER_POS) | TYPE_DATA_16BIT)
@@ -274,4 +273,4 @@ uint8_t HF_GetIDSize(uint16_t dataID);
 
 #endif /* REGISTER_INTERFACE_H */
 
-/************************ (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/************************ (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

@@ -113,19 +113,30 @@ int main(void)
   /* Initialize interrupts */
   MX_NVIC_Init();
   /* USER CODE BEGIN 2 */
+  int current_speed = 100;
+  int speed_step = 100;
   MC_StartMotor1();
-  MC_ProgramPositionCommandMotor1( PI * 0, 0.5 );               /* 设置起始位置 */
-  HAL_Delay(3000);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-        MC_ProgramPositionCommandMotor1( PI * 2, 0.5 );               /* 一圈的位置 */
-        HAL_Delay(3000);
-        MC_ProgramPositionCommandMotor1( PI * 4, 0.5 );               /* 2圈的位置 */
-        HAL_Delay(3000);
+    MC_ProgramSpeedRampMotor1_F((float_t)current_speed, 1000);
+    HAL_Delay(5000);
+
+    current_speed += speed_step;
+
+    if (current_speed >= 1500)
+    {
+      current_speed = 1500;
+      speed_step = -100;
+    }
+    else if (current_speed <= 100)
+    {
+      current_speed = 100;
+      speed_step = 100;
+    }
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -549,8 +560,9 @@ static void MX_DMA_Init(void)
 static void MX_GPIO_Init(void)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
-/* USER CODE BEGIN MX_GPIO_Init_1 */
-/* USER CODE END MX_GPIO_Init_1 */
+  /* USER CODE BEGIN MX_GPIO_Init_1 */
+
+  /* USER CODE END MX_GPIO_Init_1 */
 
   /* GPIO Ports Clock Enable */
   __HAL_RCC_GPIOE_CLK_ENABLE();
@@ -576,8 +588,9 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(M1_EN_DRIVER_GPIO_Port, &GPIO_InitStruct);
 
-/* USER CODE BEGIN MX_GPIO_Init_2 */
-/* USER CODE END MX_GPIO_Init_2 */
+  /* USER CODE BEGIN MX_GPIO_Init_2 */
+
+  /* USER CODE END MX_GPIO_Init_2 */
 }
 
 /* USER CODE BEGIN 4 */
@@ -598,8 +611,7 @@ void Error_Handler(void)
   }
   /* USER CODE END Error_Handler_Debug */
 }
-
-#ifdef  USE_FULL_ASSERT
+#ifdef USE_FULL_ASSERT
 /**
   * @brief  Reports the name of the source file and the source line number
   *         where the assert_param error has occurred.

@@ -386,7 +386,7 @@
       <#assign SPD_M2   = "&STO_PLL_M2">
       <#assign SPD_init_M2 = "STO_PLL_Init" >
       <#assign SPD_calcAvrgMecSpeedUnit_M2 = "STO_PLL_CalcAvrgMecSpeedUnit" >
-      <#assign SPD_calcElAngle_M2 = "STO_PLL_CalcElAngle" >   /* if not sensorless then 2nd parameter is MC_NULL*/
+      <#assign SPD_calcElAngle_M2 = "STO_PLL_CalcElAngle" >
       <#assign SPD_calcAvergElSpeedDpp_M2 = "STO_PLL_CalcAvrgElSpeedDpp">
       <#assign SPD_clear_M2 = "STO_PLL_Clear">
     <#elseif  MC.M2_SPEED_SENSOR == "STO_CORDIC">

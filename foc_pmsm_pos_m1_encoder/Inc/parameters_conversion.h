@@ -8,7 +8,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -63,8 +63,8 @@
 #define PHASE3_FINAL_CURRENT                (PHASE3_FINAL_CURRENT_A * CURRENT_CONV_FACTOR)
 #define PHASE4_FINAL_CURRENT                (PHASE4_FINAL_CURRENT_A * CURRENT_CONV_FACTOR)
 #define PHASE5_FINAL_CURRENT                (PHASE5_FINAL_CURRENT_A * CURRENT_CONV_FACTOR)
-#define MEDIUM_FREQUENCY_TASK_RATE          (uint16_t)POSITION_LOOP_FREQUENCY_HZ
-#define MF_TASK_OCCURENCE_TICKS             (SYS_TICK_FREQUENCY / POSITION_LOOP_FREQUENCY_HZ) - 1u
+#define MEDIUM_FREQUENCY_TASK_RATE          (uint16_t)SPEED_LOOP_FREQUENCY_HZ
+#define MF_TASK_OCCURENCE_TICKS             (SYS_TICK_FREQUENCY / SPEED_LOOP_FREQUENCY_HZ) - 1u
 #define UI_TASK_OCCURENCE_TICKS             (SYS_TICK_FREQUENCY / UI_TASK_FREQUENCY_HZ) - 1u
 #define SERIALCOM_TIMEOUT_OCCURENCE_TICKS   (SYS_TICK_FREQUENCY / SERIAL_COM_TIMEOUT_INVERSE) - 1u
 #define SERIALCOM_ATR_TIME_TICKS            (uint16_t)(((SYS_TICK_FREQUENCY * SERIAL_COM_ATR_TIME_MS) / 1000u) - 1u)
@@ -116,6 +116,13 @@
 #define TOFF_NS                             500
 #define TON                                 (uint16_t)((TON_NS * ADV_TIM_CLK_MHz)  / 2000)
 #define TOFF                                (uint16_t)((TOFF_NS * ADV_TIM_CLK_MHz) / 2000)
+
+#define M1_CHARGE_BOOT_CAP_TICKS          (((uint16_t)SYS_TICK_FREQUENCY * (uint16_t)10) / 1000U)
+#define M1_CHARGE_BOOT_CAP_DUTY_CYCLES ((uint32_t)0.000\
+                                      * ((uint32_t)PWM_PERIOD_CYCLES / 2U))
+#define M2_CHARGE_BOOT_CAP_TICKS         (((uint16_t)SYS_TICK_FREQUENCY * (uint16_t)10) / 1000U)
+#define M2_CHARGE_BOOT_CAP_DUTY_CYCLES ((uint32_t)0\
+                                      * ((uint32_t)PWM_PERIOD_CYCLES2 / 2U))
 
 /**********************/
 /* MOTOR 1 ADC Timing */
@@ -192,4 +199,4 @@
 
 #endif /*PARAMETERS_CONVERSION_H*/
 
-/******************* (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/******************* (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

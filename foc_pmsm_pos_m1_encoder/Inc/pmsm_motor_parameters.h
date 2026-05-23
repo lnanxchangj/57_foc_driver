@@ -8,7 +8,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -29,8 +29,8 @@
 
 /***************** MOTOR ELECTRICAL PARAMETERS  ******************************/
 #define POLE_PAIR_NUM           4 /* Number of motor pole pairs */
-#define RS                      0.59 /* Stator resistance , ohm*/
-#define LS                      0.00066 /* Stator inductance, H
+#define RS                      0.35 /* Stator resistance , ohm*/
+#define LS                      0.00064 /* Stator inductance, H
                                                  For I-PMSM it is equal to Lq */
 
 /* When using Id = 0, NOMINAL_CURRENT is utilized to saturate the output of the
@@ -42,7 +42,7 @@
 */
 
 #define MOTOR_VOLTAGE_CONSTANT  3.0 /*!< Volts RMS ph-ph /kRPM */
-#define MOTOR_MAX_SPEED_RPM     4000 /*!< Maximum rated speed  */
+#define MOTOR_MAX_SPEED_RPM     6800 /*!< Maximum rated speed  */
 #define NOMINAL_CURRENT_A       10
 
 #define ID_DEMAG_A              -10 /*!< Demagnetization current */
@@ -58,14 +58,14 @@
                                                  It can be either DEGREES_120 or
                                                  DEGREES_60 */
 
-#define HALL_PHASE_SHIFT        120 /*!< Define here in degrees
+#define HALL_PHASE_SHIFT        300 /*!< Define here in degrees
                                                  the electrical phase shift between
                                                  the low to high transition of
                                                  signal H1 and the maximum of
                                                  the Bemf induced on phase A */
 /*** Quadrature encoder ***/
-#define M1_ENCODER_PPR          1000  /*!< Number of pulses per
+#define M1_ENCODER_PPR          2000  /*!< Number of pulses per
                                             revolution */
 
 #endif /* PMSM_MOTOR_PARAMETERS_H */
-/******************* (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/******************* (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

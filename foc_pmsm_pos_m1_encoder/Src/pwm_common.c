@@ -11,7 +11,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -27,6 +27,14 @@
 #include "pwm_common.h"
 
 /** @addtogroup MCSDK
+  * @{
+  */
+
+/** @addtogroup ConvFOC
+  * @{
+  */
+
+/** @addtogroup MCLLAPI
   * @{
   */
 
@@ -48,6 +56,9 @@ __weak void startTimers(void)
   uint32_t isTIM2ClockOn;
   uint32_t trigOut;
 
+/* Motor 1 ADC interrupt */
+  LL_ADC_ClearFlag_JEOS(ADC1);
+  LL_ADC_EnableIT_JEOS(ADC1);
   /* Motor 1 timer slave mode ITR1 (TIMER2) sensitive */
   LL_TIM_SetTriggerInput(TIM1, LL_TIM_TS_ITR1);
   LL_TIM_SetSlaveMode(TIM1, LL_TIM_SLAVEMODE_TRIGGER);
@@ -141,4 +152,4 @@ __weak void waitForPolarizationEnd(TIM_TypeDef *TIMx, uint16_t  *SWerror, uint8_
   * @}
   */
 
-/************************ (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/************************ (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

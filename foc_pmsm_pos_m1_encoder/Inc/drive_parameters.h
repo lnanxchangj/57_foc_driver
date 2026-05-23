@@ -9,7 +9,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -31,7 +31,7 @@
 /******** MAIN AND AUXILIARY SPEED/POSITION SENSOR(S) SETTINGS SECTION ********/
 
 /*** Speed measurement settings ***/
-#define MAX_APPLICATION_SPEED_RPM           4000 /*!< rpm, mechanical */
+#define MAX_APPLICATION_SPEED_RPM           6800 /*!< rpm, mechanical */
 #define MIN_APPLICATION_SPEED_RPM           0 /*!< rpm, mechanical, absolute value */
 #define M1_SS_MEAS_ERRORS_BEFORE_FAULTS     3 /*!< Number of speed measurement errors before main sensor goes in fault */
 
@@ -55,33 +55,34 @@
 #define ISR_FREQUENCY_HZ                    (PWM_FREQUENCY/REGULATION_EXECUTION_RATE) /*!< @brief FOC execution rate in Hz */
 
 /* Gains values for torque and flux control loops */
-#define PID_TORQUE_KP_DEFAULT               2323
-#define PID_TORQUE_KI_DEFAULT               2077
+#define PID_TORQUE_KP_DEFAULT               2253
+#define PID_TORQUE_KI_DEFAULT               2464
 #define PID_TORQUE_KD_DEFAULT               100
-#define PID_FLUX_KP_DEFAULT                 2323
-#define PID_FLUX_KI_DEFAULT                 2077
+#define PID_FLUX_KP_DEFAULT                 2253
+#define PID_FLUX_KI_DEFAULT                 2464
 #define PID_FLUX_KD_DEFAULT                 100
 
 /* Torque/Flux control loop gains dividers*/
 #define TF_KPDIV                            512
-#define TF_KIDIV                            8192
+#define TF_KIDIV                            16384
 #define TF_KDDIV                            8192
 #define TF_KPDIV_LOG                        LOG2((512))
-#define TF_KIDIV_LOG                        LOG2((8192))
+#define TF_KIDIV_LOG                        LOG2((16384))
 #define TF_KDDIV_LOG                        LOG2((8192))
 #define TFDIFFERENTIAL_TERM_ENABLING        DISABLE
 
-#define PID_SPEED_KP_DEFAULT                30000/(SPEED_UNIT/10) /* Workbench compute the gain for 01Hz unit*/
-#define PID_SPEED_KI_DEFAULT                5800/(SPEED_UNIT/10) /* Workbench compute the gain for 01Hz unit*/
+#define PID_SPEED_KP_DEFAULT                2098/(SPEED_UNIT/10) /* Workbench compute the gain for 01Hz unit*/
+#define PID_SPEED_KI_DEFAULT                0/(SPEED_UNIT/10) /* Workbench compute the gain for 01Hz unit*/
 #define PID_SPEED_KD_DEFAULT                0/(SPEED_UNIT/10) /* Workbench compute the gain for 01Hz unit*/
 
-#define POSITION_LOOP_FREQUENCY_HZ          (uint16_t)1000 /*!< Execution rate of position control regulation loop (Hz) */
+/* Speed control loop */
+#define SPEED_LOOP_FREQUENCY_HZ             (uint16_t)1000 /*!<Execution rate of speed regulation loop (Hz) */
 
 /* Speed PID parameter dividers */
-#define SP_KPDIV                            2048
+#define SP_KPDIV                            8192
 #define SP_KIDIV                            16384
 #define SP_KDDIV                            16
-#define SP_KPDIV_LOG                        LOG2((2048))
+#define SP_KPDIV_LOG                        LOG2((8192))
 #define SP_KIDIV_LOG                        LOG2((16384))
 #define SP_KDDIV_LOG                        LOG2((16))
 
@@ -99,21 +100,9 @@
 #define DEFAULT_TORQUE_COMPONENT_A          0
 #define DEFAULT_FLUX_COMPONENT_A            0
 
-#define PID_POSITION_KP_GAIN                1000
-#define PID_POSITION_KI_GAIN                500
-#define PID_POSITION_KD_GAIN                500
-#define PID_POSITION_KPDIV                  1024
-#define PID_POSITION_KIDIV                  32768
-#define PID_POSITION_KDDIV                  16
-#define PID_POSITION_KPDIV_LOG              LOG2((1024))
-#define PID_POSITION_KIDIV_LOG              LOG2((32768))
-#define PID_POSITION_KDDIV_LOG              LOG2((16))
-#define PID_POSITION_ANGLE_STEP             10.0
-#define PID_POSITION_MOV_DURATION           10.0
-
 /**************************    FIRMWARE PROTECTIONS SECTION   *****************/
-#define OV_VOLTAGE_THRESHOLD_V              29 /*!< Over-voltage threshold */
-#define UD_VOLTAGE_THRESHOLD_V              10 /*!< Under-voltage threshold */
+#define OV_VOLTAGE_THRESHOLD_V              28.8 /*!< Over-voltage threshold */
+#define UD_VOLTAGE_THRESHOLD_V              10.0 /*!< Under-voltage threshold */
 #ifdef NOT_IMPLEMENTED
 #define ON_OVER_VOLTAGE                     TURN_OFF_PWM /*!< TURN_OFF_PWM, TURN_ON_R_BRAKE or TURN_ON_LOW_SIDES */
 #endif /* NOT_IMPLEMENTED */
@@ -156,4 +145,4 @@
 /* ##@@_USER_CODE_END_##@@ */
 
 #endif /*DRIVE_PARAMETERS_H*/
-/******************* (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/******************* (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

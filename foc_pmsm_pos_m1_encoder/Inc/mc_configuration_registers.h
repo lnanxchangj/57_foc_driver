@@ -9,7 +9,7 @@
   ******************************************************************************
   * @attention
   *
-  * <h2><center>&copy; Copyright (c) 2025 STMicroelectronics.
+  * <h2><center>&copy; Copyright (c) 2026 STMicroelectronics.
   * All rights reserved.</center></h2>
   *
   * This software component is licensed by ST under Ultimate Liberty license
@@ -82,7 +82,7 @@ typedef struct
 
 #define SDK_VERSION_MAIN   (0x6) /*!< [31:24] main version */
 #define SDK_VERSION_SUB1   (0x4) /*!< [23:16] sub1 version */
-#define SDK_VERSION_SUB2   (0x1) /*!< [15:8]  sub2 version */
+#define SDK_VERSION_SUB2   (0x2) /*!< [15:8]  sub2 version */
 #define SDK_VERSION_RC     (0x0) /*!< [7:0]  release candidate */
 #define SDK_VERSION               ((SDK_VERSION_MAIN << 24U)\
                                   |(SDK_VERSION_SUB1 << 16U)\
@@ -121,7 +121,7 @@ typedef struct
 #define FLAG_MCP_OVER_UARTA        (1U << 1U)
 #define FLAG_MCP_OVER_UARTB        0U
 
-#define configurationFlag1_M1     (POSITION_CTRL_FLAG|VBUS_SENSING_FLAG)
+#define configurationFlag1_M1     (VBUS_SENSING_FLAG)
 #define configurationFlag2_M1     (QUASI_SYNC_FLAG)
 
 #define DRIVE_TYPE_M1              0
@@ -139,4 +139,4 @@ extern const MotorConfig_reg_t *MotorConfig_reg[NBR_OF_MOTORS];
 extern const ApplicationConfig_reg_t *ApplicationConfig_reg[NBR_OF_MOTORS];
 
 #endif /* MC_CONFIGURATION_REGISTERS_H */
-/************************ (C) COPYRIGHT 2025 STMicroelectronics *****END OF FILE****/
+/************************ (C) COPYRIGHT 2026 STMicroelectronics *****END OF FILE****/

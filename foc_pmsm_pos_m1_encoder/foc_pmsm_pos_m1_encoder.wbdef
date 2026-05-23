@@ -30,19 +30,18 @@
         <define key="ENC_A_GPIO_PORT" value="GPIOC" />
         <define key="ENC_B_GPIO_PIN" value="GPIO_Pin_7" />
         <define key="ENC_B_GPIO_PORT" value="GPIOC" />
-        <define key="ENC_ICx_FILTER" value="118" />
+        <define key="ENC_ICx_FILTER" value="126" />
         <define key="ENC_INVERT_SPEED" value="DISABLE" />
         <define key="ENC_TIMER_SELECTION" value="ENC_TIM3" />
         <define key="ENC_USE_CH3" value="FALSE" />
         <define key="ENCODER" value="TRUE" />
         <define key="ENCODER_AVAILABLE" value="TRUE" />
-        <define key="ENCODER_PPR" value="1000" />
+        <define key="ENCODER_PPR" value="2000" />
         <define key="EXT_CLK_8_MHZ" value="TRUE" />
         <define key="EXT_CLOCK_FREQUENCY" value="EXT_CLK_8_MHZ" />
-        <define key="EXT_SWD_PINS" value="[{'pin':'PA13','ip':'SYS','signal':'SYS_JTMS-SWDIO','mode':'Serial_Wire','locked':'true','label':'TMS'},{'pin':'PA14','ip':'SYS','signal':'SYS_JTCK-SWCLK','mode':'Serial_Wire','locked':'true','label':'TCK'}]" />
         <define key="FEEDBACK_NET_FILTERING" value="FALSE" />
         <define key="FLASH_SIZE" value="1024" />
-        <define key="HALL_SENSORS_AVAILABLE" value="TRUE" />
+        <define key="HALL_SENSORS_AVAILABLE" value="FALSE" />
         <define key="HIGH_SIDE_IDLE_STATE" value="TURN_OFF" />
         <define key="HW_COMPLEMENTED_LOW_SIDE" value="DISABLE" />
         <define key="HW_DEAD_TIME_NS" value="200" />
@@ -59,9 +58,9 @@
         <define key="M1_BOARD_MAX_CURRENT" value="10" />
         <define key="M1_BUS_VOLTAGE_READING" value="ENABLE" />
         <define key="M1_COMMUTATION_STEP_TIME_BUF_SIZE" value="12" />
-        <define key="M1_CONSTANT1_D" value="181180" />
-        <define key="M1_CONSTANT1_Q" value="181180" />
-        <define key="M1_CONSTANT2_QD" value="14350" />
+        <define key="M1_CONSTANT1_D" value="175690" />
+        <define key="M1_CONSTANT1_Q" value="175690" />
+        <define key="M1_CONSTANT2_QD" value="14593" />
         <define key="M1_CS_ADC_NUM" value="2" />
         <define key="M1_CS_ADC_PHASE_SHARED" value="V" />
         <define key="M1_CS_ADC_U" value="ADC1" />
@@ -87,11 +86,11 @@
         <define key="M1_ENC_AVERAGING_FIFO_DEPTH" value="16" />
         <define key="M1_ENC_B_GPIO_PIN" value="GPIO_Pin_7" />
         <define key="M1_ENC_B_GPIO_PORT" value="GPIOC" />
-        <define key="M1_ENC_ICx_FILTER" value="118" />
+        <define key="M1_ENC_ICx_FILTER" value="126" />
         <define key="M1_ENC_TIMER_IRQ" value="TIM3" />
         <define key="M1_ENC_TIMER_SELECTION" value="ENC_TIM3" />
         <define key="M1_ENC_USE_CH3" value="FALSE" />
-        <define key="M1_ENCODER_PPR" value="1000" />
+        <define key="M1_ENCODER_PPR" value="2000" />
         <define key="M1_FEED_FORWARD_CURRENT_REG_ENABLING" value="DISABLE" />
         <define key="M1_FINAL_I_ALIGNMENT" value="10" />
         <define key="M1_FLUX_WEAKENING_ENABLING" value="DISABLE" />
@@ -100,7 +99,7 @@
         <define key="M1_FW_KP_GAIN" value="3000" />
         <define key="M1_FW_KPDIV" value="32768" />
         <define key="M1_FW_VOLTAGE_REF" value="985" />
-        <define key="M1_HALL_PHASE_SHIFT" value="120" />
+        <define key="M1_HALL_PHASE_SHIFT" value="300" />
         <define key="M1_HALL_SENSORS_PLACEMENT" value="DEGREES_120" />
         <define key="M1_HIGH_SIDE_IDLE_STATE" value="TURN_OFF" />
         <define key="M1_HW_DEAD_TIME_NS" value="200" />
@@ -110,13 +109,13 @@
         <define key="M1_LDLQ_RATIO" value="1.000" />
         <define key="M1_LOW_SIDE_IDLE_STATE" value="TURN_OFF" />
         <define key="M1_LOW_SIDE_SIGNALS_ENABLING" value="LS_PWM_TIMER" />
-        <define key="M1_LS" value="0.00066" />
-        <define key="M1_MAX_APPLICATION_SPEED" value="4000" />
+        <define key="M1_LS" value="0.00064" />
+        <define key="M1_MAX_APPLICATION_SPEED" value="6800" />
         <define key="M1_MAX_MODULATION_INDEX" value="96" />
         <define key="M1_MIN_APPLICATION_SPEED" value="0" />
-        <define key="M1_MOTOR_MAX_SPEED_RPM" value="4000" />
+        <define key="M1_MOTOR_MAX_SPEED_RPM" value="6800" />
         <define key="M1_MOTOR_NAME" value="42JSF840AS-1000-8" />
-        <define key="M1_MOTOR_RATED_FLUX" value="0.036129974" />
+        <define key="M1_MOTOR_RATED_FLUX" value="0.036742346" />
         <define key="M1_MOTOR_VOLTAGE_CONSTANT" value="3.0" />
         <define key="M1_MTPA_ENABLING" value="DISABLE" />
         <define key="M1_NOMINAL_BUS_VOLTAGE_V" value="24" />
@@ -125,27 +124,20 @@
         <define key="M1_OFST" value="{0,0,0,0,0,0,0,0}" />
         <define key="M1_ON_OVER_VOLTAGE" value="TURN_OFF_PWM" />
         <define key="M1_OV_VOLTAGE_PROT_ENABLING" value="ENABLE" />
-        <define key="M1_OV_VOLTAGE_THRESHOLD_V" value="29" />
+        <define key="M1_OV_VOLTAGE_THRESHOLD_V" value="28.8" />
         <define key="M1_OVERMODULATION" value="FALSE" />
-        <define key="M1_OVP_THRESHOLD_HIGH" value="29" />
+        <define key="M1_OVP_THRESHOLD_HIGH" value="28.8" />
         <define key="M1_PID_FLUX_KD_DEFAULT" value="100" />
-        <define key="M1_PID_FLUX_KI_DEFAULT" value="2077" />
-        <define key="M1_PID_FLUX_KP_DEFAULT" value="2323" />
+        <define key="M1_PID_FLUX_KI_DEFAULT" value="2464" />
+        <define key="M1_PID_FLUX_KP_DEFAULT" value="2253" />
         <define key="M1_PID_SPEED_KD_DEFAULT" value="0" />
-        <define key="M1_PID_SPEED_KI_DEFAULT" value="5800" />
-        <define key="M1_PID_SPEED_KP_DEFAULT" value="30000" />
+        <define key="M1_PID_SPEED_KI_DEFAULT" value="0" />
+        <define key="M1_PID_SPEED_KP_DEFAULT" value="2098" />
         <define key="M1_PID_TORQUE_KD_DEFAULT" value="100" />
-        <define key="M1_PID_TORQUE_KI_DEFAULT" value="2077" />
-        <define key="M1_PID_TORQUE_KP_DEFAULT" value="2323" />
+        <define key="M1_PID_TORQUE_KI_DEFAULT" value="2464" />
+        <define key="M1_PID_TORQUE_KP_DEFAULT" value="2253" />
         <define key="M1_POLE_PAIR_NUM" value="4" />
-        <define key="M1_POSITION_CTRL_ENABLING" value="ENABLE" />
-        <define key="M1_POSITION_CTRL_KD_GAIN" value="500" />
-        <define key="M1_POSITION_CTRL_KDDIV" value="16" />
-        <define key="M1_POSITION_CTRL_KI_GAIN" value="500" />
-        <define key="M1_POSITION_CTRL_KIDIV" value="32768" />
-        <define key="M1_POSITION_CTRL_KP_GAIN" value="1000" />
-        <define key="M1_POSITION_CTRL_KPDIV" value="1024" />
-        <define key="M1_POSITION_LOOP_FREQUENCY_HZ" value="1000" />
+        <define key="M1_POSITION_CTRL_ENABLING" value="DISABLE" />
         <define key="M1_POTENTIOMETER_ENABLE" value="FALSE" />
         <define key="M1_POWERBOARD_NAME" value="DMF407_M1" />
         <define key="M1_PWM_CHARGE_BOOT_CAP_DUTY_CYCLES" value="0.000" />
@@ -156,24 +148,25 @@
         <define key="M1_PWM_TIMER_SELECTION" value="PWM_TIM1" />
         <define key="M1_PWM_TIMER_UP_IRQ" value="TIM1_UP_TIM10" />
         <define key="M1_REGULATION_EXECUTION_RATE" value="1" />
-        <define key="M1_RS" value="0.59" />
+        <define key="M1_RS" value="0.35" />
         <define key="M1_RSHUNT" value="0.02" />
         <define key="M1_SEGDIV" value="0" />
         <define key="M1_SHARED_SIGNAL_ENABLE" value="FALSE" />
         <define key="M1_SP_KDDIV" value="16" />
         <define key="M1_SP_KIDIV" value="16384" />
-        <define key="M1_SP_KPDIV" value="2048" />
+        <define key="M1_SP_KPDIV" value="8192" />
         <define key="M1_SPD_DIFFERENTIAL_TERM_ENABLING" value="DISABLE" />
+        <define key="M1_SPEED_LOOP_FREQUENCY_HZ" value="1000" />
         <define key="M1_SPEED_SENSOR" value="QUAD_ENCODER" />
         <define key="M1_SS_MEAS_ERRORS_BEFORE_FAULTS" value="3" />
         <define key="M1_SW_DEADTIME_NS" value="200" />
         <define key="M1_TEMPERATURE_READING" value="DISABLE" />
         <define key="M1_TF_KDDIV" value="8192" />
-        <define key="M1_TF_KIDIV" value="8192" />
+        <define key="M1_TF_KIDIV" value="16384" />
         <define key="M1_TF_KPDIV" value="512" />
         <define key="M1_TNOISE_NS" value="30" />
         <define key="M1_TRISE_NS" value="2550" />
-        <define key="M1_UD_VOLTAGE_THRESHOLD_V" value="10" />
+        <define key="M1_UD_VOLTAGE_THRESHOLD_V" value="10.0" />
         <define key="M1_USE_INTERNAL_OPAMP" value="DISABLE" />
         <define key="M1_UV_VOLTAGE_PROT_ENABLING" value="ENABLE" />
         <define key="M1_VBUS_ADC" value="ADC1" />
@@ -181,7 +174,7 @@
         <define key="M1_VBUS_CHANNEL" value="ADC_Channel_9" />
         <define key="M1_VBUS_PARTITIONING_FACTOR" value="0.04" />
         <define key="MAX_READABLE_CURRENT" value="13.75" />
-        <define key="MC_WORKBENCH_VERSION" value="6.4.1" />
+        <define key="MC_WORKBENCH_VERSION" value="6.4.2" />
         <define key="MCP_ASPEP_OVER_UART" value="TRUE" />
         <define key="MCP_ASYNC_EN" value="TRUE" />
         <define key="MCP_ASYNC_OVER_ASPEP_EN" value="TRUE" />
@@ -291,12 +284,12 @@
         <define key="WB_MX_STACKSIZE" value="0x400" />
         <define key="WB_MX_TRUSTZONE_AVAILABLE" value="FALSE" />
         <define key="WB_UI_CUTOFF_FREQUENCY" value="6000" />
-        <define key="WB_UI_ENCODER_HAS_INDEX_PIN" value="TRUE" />
+        <define key="WB_UI_ENCODER_HAS_INDEX_PIN" value="FALSE" />
         <define key="WB_UI_FLUX_TARGET" value="0" />
-        <define key="WB_UI_FRICTION" value="0.49" />
-        <define key="WB_UI_INERTIA" value="18.5" />
+        <define key="WB_UI_FRICTION" value="0.1" />
+        <define key="WB_UI_INERTIA" value="4" />
         <define key="WB_UI_MAGNETIC_STRUCTURE" value="SM-PMSM" />
-        <define key="WB_UI_MAX_CURRENT" value="13.5" />
+        <define key="WB_UI_MAX_CURRENT" value="10" />
         <define key="WB_UI_MAX_NOMINAL_DC_VOLTAGE" value="24" />
         <define key="WB_UI_MAX_PWMFREQUENCY" value="50000" />
         <define key="WB_UI_MOTOR_DESCRIPTION" value="new motor" />
